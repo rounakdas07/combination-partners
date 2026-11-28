@@ -9,7 +9,7 @@
 - Every decision reconciles in the audit. All retained records reproduce from the retained selected source fields.
 - 18 Python checks passed, including separate monotherapies, placebo, antifungal and DDI false positives, missing/estimated dates, closed sites, network exclusions, audit reconciliation, sponsor grouping, recent-registration semantics and spreadsheet-formula handling.
 - `node --check app.js` passed.
-- Three outreach variants are 191, 202 and 203 characters, including spaces and punctuation.
+- Three current outreach variants are 250, 281 and 272 characters, including spaces, punctuation and the complete intended demo URL. The URL must be checked after deployment before sending.
 
 ## Browser checks
 
