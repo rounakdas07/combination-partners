@@ -1,8 +1,8 @@
-# Combination partners
+# Big Picture Bio — Combination Partner Brief
 
 A practical partner-research brief prepared independently by Rounak Das for Big Picture Bio. Built from a complete public ClinicalTrials.gov query, with a deterministic screen, original-source links and a reviewable audit.
 
-**Open `index.html` in a browser.** The application is a single self-contained file: all data, styles and JavaScript are embedded. No installation, account, API key, paid service or runtime network request is needed. The supporting file links work when the repository is served as a static directory. No public demo has been published yet.
+**Open `Big_Picture_Bio_Combination_Partner_Brief.html` in a browser.** The application is a single self-contained file: all data, styles and JavaScript are embedded. No installation, account, API key, paid service or runtime network request is needed. The supporting file links work when the repository is served as a static directory. No public demo has been published yet. The identical `index.html` entry point is included for static hosting.
 
 ## The decision this helps with
 
