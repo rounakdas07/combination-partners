@@ -2,7 +2,9 @@
 
 A practical partner-research brief prepared independently by Rounak Das for Big Picture Bio. Built from a complete public ClinicalTrials.gov query, with a deterministic screen, original-source links and a reviewable audit.
 
-**Open `Big_Picture_Bio_Combination_Partner_Brief.html` in a browser.** The application is a single self-contained file: all data, styles and JavaScript are embedded. No installation, account, API key, paid service or runtime network request is needed. The supporting file links work when the repository is served as a static directory. No public demo has been published yet. The identical `index.html` entry point is included for static hosting.
+**[Open the live demo](https://rounakdas07.github.io/combination-partners/)** · [Source repository](https://github.com/rounakdas07/combination-partners)
+
+For offline use, open `Big_Picture_Bio_Combination_Partner_Brief.html` in a browser. The application is a single self-contained file: all data, styles and JavaScript are embedded. No installation, account, API key, paid service or runtime network request is needed. The supporting file links work when the repository is served as a static directory. The identical `index.html` entry point is included for static hosting.
 
 ## The decision this helps with
 
@@ -41,6 +43,6 @@ The original brief includes strict qualification and novelty gates. **Not all ca
 
 ## Publication
 
-Source is in the separate private repository `rounakdas07/combination-partners`. Public visibility and GitHub Pages publication remain pending explicit approval after automatic review blocked the public repository creation. Nothing has been emailed or messaged to a founder or sponsor.
+Source is in the separate public repository [rounakdas07/combination-partners](https://github.com/rounakdas07/combination-partners). The [GitHub Pages demo](https://rounakdas07.github.io/combination-partners/) is served from `main` at the repository root. Nothing has been emailed or messaged to a founder or sponsor.
 
 Original application code: MIT. ClinicalTrials.gov and company-source content retain their original terms. Independent work; no affiliation or endorsement by Big Picture Bio.

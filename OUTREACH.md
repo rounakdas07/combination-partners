@@ -4,9 +4,9 @@ Target: [Kerstin Papenfuss](https://www.linkedin.com/in/kerstin-papenfuss/), CEO
 
 Separate source repository: https://github.com/rounakdas07/combination-partners
 
-Status: repository remains private. Public repository visibility and GitHub Pages deployment are blocked pending explicit public-release approval. The demo URL below is the intended destination, not a verified live demo. Do not send these drafts until the demo is published and checked.
+Verified live demo: https://rounakdas07.github.io/combination-partners/
 
-These are new-project outreach drafts. The earlier instruction not to repeat a link applied to the Sona follow-up. A newly published project should have its own demo link.
+These are new-project outreach drafts. Each includes the project’s own demo link.
 
 ## Option 1: 250 characters
 
@@ -20,4 +20,4 @@ Hey Kerstin, I built a brief of five potential partners for Big Picture Bio, wit
 
 Hey Kerstin, I’m a Nottingham medical student with OncoFlow experience. I built this to help Big Picture Bio find combination partners: https://rounakdas07.github.io/combination-partners/ Five recent leads, trial evidence and contact routes. Can I help part-time remotely?
 
-Counts include spaces, punctuation and the complete intended demo URL. No message has been sent. Leads are potential prospects, not confirmed buyers or endorsements.
+Counts include spaces, punctuation and the complete demo URL. No message has been sent. Leads are potential prospects, not confirmed buyers or endorsements.

@@ -39,7 +39,7 @@ This brief turns public early-phase cancer trials into a ranked set of potential
 - A single self-contained HTML application; search, shortlist, notes, CSV and brief export.
 - Every trial links to its registry source. Aggregate counts link to the complete audit and cleaned CSV.
 - Plain research-brief layout; methods and caveats sit behind one disclosure, with critical arm-interpretation notes next to the affected data.
-- Separate GitHub repository. Public publication awaits user approval after an automatic approval review block; private source storage is allowed.
+- Separate public GitHub repository with a GitHub Pages demo, published with the user’s approval.
 - Short founder messages in OUTREACH.md; none sent.
 
 ## Quality correction from review

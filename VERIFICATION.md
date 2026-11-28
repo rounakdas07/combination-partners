@@ -9,7 +9,7 @@
 - Every decision reconciles in the audit. All retained records reproduce from the retained selected source fields.
 - 18 Python checks passed, including separate monotherapies, placebo, antifungal and DDI false positives, missing/estimated dates, closed sites, network exclusions, audit reconciliation, sponsor grouping, recent-registration semantics and spreadsheet-formula handling.
 - `node --check app.js` passed.
-- Three current outreach variants are 250, 281 and 272 characters, including spaces, punctuation and the complete intended demo URL. The URL must be checked after deployment before sending.
+- Three current outreach variants are 250, 281 and 272 characters, including spaces, punctuation and the complete live demo URL.
 
 ## Browser checks
 
@@ -24,4 +24,4 @@
 - Mobile layout checked in a 390-pixel iframe (375-pixel content viewport after scrollbar); document scroll width equalled viewport width, with no horizontal overflow. Selecting a priority team brings its detail into view.
 - Dates preserve actual versus estimated status. No application-origin JavaScript error was observed; browser-extension metadata errors were unrelated to the app.
 
-The public GitHub Pages deployment has not been tested because public publication awaits explicit approval. The source repository is private. No founder or sponsor has been contacted.
+The source repository is public. GitHub Pages deployment succeeded on 28 November 2026. The live page at https://rounakdas07.github.io/combination-partners/ was opened in Chrome: the title and five recent leads rendered correctly, a porustobart search returned one trial, reset showed 49 teams and 111 trials, and the recent filter restored five teams. The repository’s Website link points to the verified demo. No founder or sponsor has been contacted.
