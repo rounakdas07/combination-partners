@@ -1,0 +1,7 @@
+{
+  "query.cond": "cancer",
+  "query.term": "AREA[LeadSponsorClass]INDUSTRY AND (AREA[Phase]PHASE1 OR AREA[Phase]PHASE2)",
+  "filter.overallStatus": "RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING",
+  "pageSize": 1,
+  "fields": "NCTId,BriefTitle,OverallStatus,StartDate,PrimaryCompletionDate,StudyFirstPostDate,LastUpdatePostDate,LeadSponsorName,LeadSponsorClass,CollaboratorName,Condition,StudyType,Phase,DesignPrimaryPurpose,ArmGroupLabel,ArmGroupType,ArmGroupDescription,ArmGroupInterventionName,InterventionType,InterventionName,InterventionDescription,InterventionArmGroupLabel,LocationFacility,LocationStatus,LocationCity,LocationCountry,PrimaryOutcomeMeasure,PrimaryOutcomeDescription,BriefSummary,HealthyVolunteers,StartDateType,PrimaryCompletionDateType"
+}

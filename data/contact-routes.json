@@ -1,0 +1,31 @@
+{
+  "solsticeoncologyinc": {
+    "sponsor_id": "solsticeoncologyinc",
+    "url": "https://www.solsticeoncology.com/",
+    "route_label": "Business development and partnering",
+    "route_type": "business_development",
+    "checked_utc": "2026-11-28T16:27:24.176818+00:00",
+    "sha256": "72e3ef097c3509685458b69999606398da85172f1bdfb8561a28fb4881efc99c",
+    "email": "bd@solsticeoncology.com",
+    "verification": "exact_role_mailbox_found"
+  },
+  "boehringeringelheim": {
+    "sponsor_id": "boehringeringelheim",
+    "url": "https://www.boehringer-ingelheim.com/partnering/human-health-partnering/how-connect",
+    "route_label": "Human Health Partnering team and contact form",
+    "route_type": "partnering_page",
+    "checked_utc": "2026-11-28T16:27:31.692056+00:00",
+    "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+    "verification": "page_retrieved"
+  },
+  "vividiontherapeuticsinc": {
+    "sponsor_id": "vividiontherapeuticsinc",
+    "url": "https://vividion.com/contact/",
+    "route_label": "General enquiries \u2014 request routing to business development",
+    "route_type": "general_enquiries",
+    "checked_utc": "2026-11-28T16:27:36.103432+00:00",
+    "sha256": "fd493a561ed24ffe76e97cbcaeb429eb1b8693cc8a3eb334218eda1dc897cd62",
+    "email": "information@vividion.com",
+    "verification": "exact_role_mailbox_found"
+  }
+}

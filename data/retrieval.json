@@ -1,0 +1,49 @@
+{
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "query": {
+    "query.cond": "cancer",
+    "query.term": "AREA[LeadSponsorClass]INDUSTRY AND (AREA[Phase]PHASE1 OR AREA[Phase]PHASE2)",
+    "filter.overallStatus": "RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING",
+    "pageSize": 1000,
+    "fields": "NCTId,BriefTitle,OverallStatus,StartDate,PrimaryCompletionDate,StudyFirstPostDate,LastUpdatePostDate,LeadSponsorName,LeadSponsorClass,CollaboratorName,Condition,StudyType,Phase,DesignPrimaryPurpose,ArmGroupLabel,ArmGroupType,ArmGroupDescription,ArmGroupInterventionName,InterventionType,InterventionName,InterventionDescription,InterventionArmGroupLabel,LocationFacility,LocationStatus,LocationCity,LocationCountry,CentralContactName,CentralContactEMail,PrimaryOutcomeMeasure,PrimaryOutcomeDescription,BriefSummary,HealthyVolunteers,StartDateType,PrimaryCompletionDateType",
+    "countTotal": "true",
+    "sort": "StudyFirstPostDate:desc"
+  },
+  "started_utc": "2026-11-28T16:32:19.823736+00:00",
+  "pages": [
+    {
+      "index": 0,
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&query.term=AREA%5BLeadSponsorClass%5DINDUSTRY+AND+%28AREA%5BPhase%5DPHASE1+OR+AREA%5BPhase%5DPHASE2%29&filter.overallStatus=RECRUITING%2CNOT_YET_RECRUITING%2CACTIVE_NOT_RECRUITING&pageSize=1000&fields=NCTId%2CBriefTitle%2COverallStatus%2CStartDate%2CPrimaryCompletionDate%2CStudyFirstPostDate%2CLastUpdatePostDate%2CLeadSponsorName%2CLeadSponsorClass%2CCollaboratorName%2CCondition%2CStudyType%2CPhase%2CDesignPrimaryPurpose%2CArmGroupLabel%2CArmGroupType%2CArmGroupDescription%2CArmGroupInterventionName%2CInterventionType%2CInterventionName%2CInterventionDescription%2CInterventionArmGroupLabel%2CLocationFacility%2CLocationStatus%2CLocationCity%2CLocationCountry%2CCentralContactName%2CCentralContactEMail%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeDescription%2CBriefSummary%2CHealthyVolunteers%2CStartDateType%2CPrimaryCompletionDateType&countTotal=true&sort=StudyFirstPostDate%3Adesc",
+      "records": 1000,
+      "sha256": "7a3acc5f243537508f92c6747716042c341dad45d8f8af3d5aaa316d24559772"
+    },
+    {
+      "index": 1,
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&query.term=AREA%5BLeadSponsorClass%5DINDUSTRY+AND+%28AREA%5BPhase%5DPHASE1+OR+AREA%5BPhase%5DPHASE2%29&filter.overallStatus=RECRUITING%2CNOT_YET_RECRUITING%2CACTIVE_NOT_RECRUITING&pageSize=1000&fields=NCTId%2CBriefTitle%2COverallStatus%2CStartDate%2CPrimaryCompletionDate%2CStudyFirstPostDate%2CLastUpdatePostDate%2CLeadSponsorName%2CLeadSponsorClass%2CCollaboratorName%2CCondition%2CStudyType%2CPhase%2CDesignPrimaryPurpose%2CArmGroupLabel%2CArmGroupType%2CArmGroupDescription%2CArmGroupInterventionName%2CInterventionType%2CInterventionName%2CInterventionDescription%2CInterventionArmGroupLabel%2CLocationFacility%2CLocationStatus%2CLocationCity%2CLocationCountry%2CCentralContactName%2CCentralContactEMail%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeDescription%2CBriefSummary%2CHealthyVolunteers%2CStartDateType%2CPrimaryCompletionDateType&sort=StudyFirstPostDate%3Adesc&pageToken=ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuYvei1fUclD6SuP08FCfCFPTS_9dP0yI",
+      "records": 1000,
+      "sha256": "3eb8f032e62cc6b0e514f06a8f5236bf990b1e1875474c3dc3ab41acc4e59d6d"
+    },
+    {
+      "index": 2,
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&query.term=AREA%5BLeadSponsorClass%5DINDUSTRY+AND+%28AREA%5BPhase%5DPHASE1+OR+AREA%5BPhase%5DPHASE2%29&filter.overallStatus=RECRUITING%2CNOT_YET_RECRUITING%2CACTIVE_NOT_RECRUITING&pageSize=1000&fields=NCTId%2CBriefTitle%2COverallStatus%2CStartDate%2CPrimaryCompletionDate%2CStudyFirstPostDate%2CLastUpdatePostDate%2CLeadSponsorName%2CLeadSponsorClass%2CCollaboratorName%2CCondition%2CStudyType%2CPhase%2CDesignPrimaryPurpose%2CArmGroupLabel%2CArmGroupType%2CArmGroupDescription%2CArmGroupInterventionName%2CInterventionType%2CInterventionName%2CInterventionDescription%2CInterventionArmGroupLabel%2CLocationFacility%2CLocationStatus%2CLocationCity%2CLocationCountry%2CCentralContactName%2CCentralContactEMail%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeDescription%2CBriefSummary%2CHealthyVolunteers%2CStartDateType%2CPrimaryCompletionDateType&sort=StudyFirstPostDate%3Adesc&pageToken=ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuYvKh2PwanD6SuP08FCfCFPfW8dJI0CI",
+      "records": 1000,
+      "sha256": "634d5e306e8fddc19759aa09f3dcc5c81617991a04d64689781ebbeb0a12684d"
+    },
+    {
+      "index": 3,
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&query.term=AREA%5BLeadSponsorClass%5DINDUSTRY+AND+%28AREA%5BPhase%5DPHASE1+OR+AREA%5BPhase%5DPHASE2%29&filter.overallStatus=RECRUITING%2CNOT_YET_RECRUITING%2CACTIVE_NOT_RECRUITING&pageSize=1000&fields=NCTId%2CBriefTitle%2COverallStatus%2CStartDate%2CPrimaryCompletionDate%2CStudyFirstPostDate%2CLastUpdatePostDate%2CLeadSponsorName%2CLeadSponsorClass%2CCollaboratorName%2CCondition%2CStudyType%2CPhase%2CDesignPrimaryPurpose%2CArmGroupLabel%2CArmGroupType%2CArmGroupDescription%2CArmGroupInterventionName%2CInterventionType%2CInterventionName%2CInterventionDescription%2CInterventionArmGroupLabel%2CLocationFacility%2CLocationStatus%2CLocationCity%2CLocationCountry%2CCentralContactName%2CCentralContactEMail%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeDescription%2CBriefSummary%2CHealthyVolunteers%2CStartDateType%2CPrimaryCompletionDateType&sort=StudyFirstPostDate%3Adesc&pageToken=ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuY_mi1f0clD6SuP08FCfCFfXY_tdI3Q",
+      "records": 1000,
+      "sha256": "06ac7afea99e740a2c78d0e267ac452dd8e69902365d636af2b1ddcdf0e9ed1c"
+    },
+    {
+      "index": 4,
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&query.term=AREA%5BLeadSponsorClass%5DINDUSTRY+AND+%28AREA%5BPhase%5DPHASE1+OR+AREA%5BPhase%5DPHASE2%29&filter.overallStatus=RECRUITING%2CNOT_YET_RECRUITING%2CACTIVE_NOT_RECRUITING&pageSize=1000&fields=NCTId%2CBriefTitle%2COverallStatus%2CStartDate%2CPrimaryCompletionDate%2CStudyFirstPostDate%2CLastUpdatePostDate%2CLeadSponsorName%2CLeadSponsorClass%2CCollaboratorName%2CCondition%2CStudyType%2CPhase%2CDesignPrimaryPurpose%2CArmGroupLabel%2CArmGroupType%2CArmGroupDescription%2CArmGroupInterventionName%2CInterventionType%2CInterventionName%2CInterventionDescription%2CInterventionArmGroupLabel%2CLocationFacility%2CLocationStatus%2CLocationCity%2CLocationCountry%2CCentralContactName%2CCentralContactEMail%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeDescription%2CBriefSummary%2CHealthyVolunteers%2CStartDateType%2CPrimaryCompletionDateType&sort=StudyFirstPostDate%3Adesc&pageToken=ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuYPan1PYfmj6SuP08FCfCF_fW9NFK0CI",
+      "records": 288,
+      "sha256": "d471ed620249ffd8067bb1433cff3cb42b2e07da9cabc3f92f9d8488af48f038"
+    }
+  ],
+  "reported_total": 4288,
+  "retrieved_records": 4288,
+  "finished_utc": "2026-11-28T16:32:44.017294+00:00",
+  "complete": true
+}

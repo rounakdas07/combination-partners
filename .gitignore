@@ -1,0 +1,6 @@
+.cache/
+.openai/
+__pycache__/
+*.pyc
+preview/
+data/retained-source-records.json
